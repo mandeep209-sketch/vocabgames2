@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>My Game Site</title>
+
+  <style>
+
+    body {
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial;
+    }
+
+    iframe {
+      width: 900px;
+      height: 500px;
+      border: 3px solid white;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 10px;
+      margin: 10px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<h1>My Game Website</h1>
+
+<button onclick="loadGame('https://example.com')">
+Game 1
+</button>
+
+<button onclick="loadGame('https://example.com')">
+Game 2
+</button>
+
+<br><br>
+
+<iframe id="gameFrame"></iframe>
+
+<script>
+
+function loadGame(url) {
+  document.getElementById("gameFrame").src = url;
+}
+
+</script>
+
+</body>
+</html>
